@@ -3,7 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const line =
-  "My chess app filed my first win in 214 games under 'Known issues' and promised a fix in the next update.";
+  "My dating app filed my only match in 317 swipes under 'Known issues,' promised to patch her out Friday, and thanked me for waiting.";
 
 function assertEntryShape(text: string): void {
   if (text.length < 1 || text.length > 140) {
@@ -12,7 +12,7 @@ function assertEntryShape(text: string): void {
   if (text.includes("\n")) {
     throw new Error("entry must be a single line");
   }
-  if (!text.includes("214 games") || !text.includes("Known issues")) {
+  if (!text.includes("317 swipes") || !text.includes("Known issues")) {
     throw new Error("entry lost its load-bearing details");
   }
 }
